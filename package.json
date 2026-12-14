@@ -1,0 +1,1 @@
+{"description":"One honest line to a boss about a missed deadline.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"u-jackxyz72-the-honest-excuse-edcdb268","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
